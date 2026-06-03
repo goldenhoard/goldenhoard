@@ -1,0 +1,9 @@
+node_modules/
+dist/
+.env
+.cert.key
+.cert.crt
+.analytics.json
+server/uploads/
+*.log
+.DS_Store
